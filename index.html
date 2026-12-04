@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ============ SEO basics ============ -->
+  <title>Webnest Studio | Websites, AI Chatbots &amp; WhatsApp Ordering in Lahore</title>
+  <meta name="description" content="Webnest Studio is a Lahore digital studio building websites, online stores, AI chatbots and WhatsApp ordering for cafés, clinics and shops in DHA and Gulberg." />
+  <meta name="theme-color" content="#1F3D2B" />
+  <link rel="canonical" href="[SITE URL]" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Webnest Studio | We build the online home your business grows in" />
+  <meta property="og:description" content="Websites, AI chatbots and WhatsApp ordering that bring Lahore businesses more customers." />
+  <meta property="og:url" content="[SITE URL]" />
+  <meta property="og:image" content="[OG IMAGE URL]" />
+  <meta property="og:locale" content="en_PK" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Structured data so Google understands the business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Webnest Studio",
+    "description": "Lahore-based digital studio building websites, online stores, AI chatbots and WhatsApp ordering for local businesses.",
+    "url": "[SITE URL]",
+    "email": "kinzaamjad35@gmail.com",
+    "founder": { "@type": "Person", "name": "Kinza Amjad" },
+    "areaServed": "Lahore, Pakistan",
+    "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK" }
+  }
+  </script>
+
+  <!-- ============ Fonts (Fraunces for headings, DM Sans for body) ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:ital,opsz,wght@0,9..144,300..650;1,9..144,300..500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Marks JS as available before first paint (used by the loader & cursor) -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+  <!-- Skip link for keyboard users -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================================================================
+       SVG SPRITE: reusable logo, leaf and icon shapes
+       =================================================================== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="logo" viewBox="0 0 40 40">
+      <ellipse cx="20" cy="15.2" rx="5.4" ry="6.8" fill="#C9A227" />
+      <path d="M5.5 19.5h29c-1 8-7.2 13.5-14.5 13.5S6.5 27.5 5.5 19.5z" fill="currentColor" />
+      <g fill="none" stroke-linecap="round">
+        <path d="M3 17.6l6.5 3M37 17.6l-6.5 3M6.8 15.8l4.6 4.2M33.2 15.8l-4.6 4.2" stroke="currentColor" stroke-width="1.7" />
+        <path d="M9.3 24.3c3.5 1.4 7.1 2 10.7 2s7.2-.6 10.7-2M12.6 29.1c2.4.9 4.9 1.3 7.4 1.3s5-.4 7.4-1.3" stroke="var(--weave, #F6F1E7)" stroke-width="1.4" />
+      </g>
+    </symbol>
+    <symbol id="leaf" viewBox="0 0 32 32">
+      <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+        <path d="M5 27C5 14 13 6 27 5c0 14-8 22-22 22z" />
+        <path d="M5 27L19 13M11 21l-1-5M15 17l4 0" />
+      </g>
+    </symbol>
+    <symbol id="twig" viewBox="0 0 40 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+        <path d="M2 20C12 16 24 10 38 3" />
+        <path d="M14 15c-1-4 0-7 3-9M24 10c0-3 2-6 5-7M20 12c3 1 6 1 9-1" />
+      </g>
+    </symbol>
+    <symbol id="wa" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.4-2.9c-.3-.4.3-.4.7-1.4a.5.5 0 000-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.7-1.2 2.2 2.2 0 00.2-1.2c0-.1-.2-.2-.5-.3z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="check" viewBox="0 0 24 24">
+      <path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+  </svg>
+
+  <!-- ===================================================================
+       PAGE LOADER (nest logo draws in + gold progress, max ~1.5s)
+       =================================================================== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <svg class="loader-logo" viewBox="0 0 40 40">
+        <ellipse class="logo-egg" cx="20" cy="15.2" rx="5.4" ry="6.8" fill="#C9A227" />
+        <path class="draw logo-bowl" pathLength="1" d="M5.5 19.5h29c-1 8-7.2 13.5-14.5 13.5S6.5 27.5 5.5 19.5z" fill="#F6F1E7" stroke="#F6F1E7" stroke-width="1.2" stroke-linejoin="round" />
+        <g fill="none" stroke-linecap="round">
+          <path class="draw" pathLength="1" d="M3 17.6l6.5 3M37 17.6l-6.5 3M6.8 15.8l4.6 4.2M33.2 15.8l-4.6 4.2" stroke="#F6F1E7" stroke-width="1.7" />
+          <path class="draw" pathLength="1" d="M9.3 24.3c3.5 1.4 7.1 2 10.7 2s7.2-.6 10.7-2M12.6 29.1c2.4.9 4.9 1.3 7.4 1.3s5-.4 7.4-1.3" stroke="#1F3D2B" stroke-width="1.4" />
+        </g>
+      </svg>
+      <div class="loader-bar"><span id="loaderBar"></span></div>
+    </div>
+  </div>
+
+  <!-- Thin gold scroll-progress line -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <!-- Custom cursor (desktop only, created hidden; JS activates it) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Film grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===================================================================
+       1. NAVBAR
+       =================================================================== -->
+  <header class="nav" id="nav">
+    <div class="nav-inner container">
+      <a href="#top" class="brand" aria-label="Webnest Studio, back to top">
+        <svg class="brand-mark"><use href="#logo" /></svg>
+        <span class="brand-name">Webnest <em>Studio</em></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#workshops">Workshops</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn btn-gold btn-sm magnetic nav-cta" href="https://wa.me/[WHATSAPP NUMBER]" target="_blank" rel="noopener">
+        <svg class="ico" aria-hidden="true"><use href="#wa" /></svg><span>WhatsApp us</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================================================================
+         2. HERO
+         =================================================================== -->
+    <section class="hero" id="top">
+      <!-- Living background: drifting glow orbs (parallax layer) -->
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+        <span class="orb orb-4"></span>
+      </div>
+      <!-- Floating leaf / twig particles are injected here by script.js -->
+      <div class="particles" id="particles" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <!-- Brand intro: logo draws itself, letters fade up -->
+          <div class="hero-brand">
+            <svg class="hero-logo" viewBox="0 0 40 40" aria-hidden="true">
+        <ellipse class="logo-egg" cx="20" cy="15.2" rx="5.4" ry="6.8" fill="#C9A227" />
+        <path class="draw logo-bowl" pathLength="1" d="M5.5 19.5h29c-1 8-7.2 13.5-14.5 13.5S6.5 27.5 5.5 19.5z" fill="#1F3D2B" stroke="#1F3D2B" stroke-width="1.2" stroke-linejoin="round" />
+        <g fill="none" stroke-linecap="round">
+          <path class="draw" pathLength="1" d="M3 17.6l6.5 3M37 17.6l-6.5 3M6.8 15.8l4.6 4.2M33.2 15.8l-4.6 4.2" stroke="#1F3D2B" stroke-width="1.7" />
+          <path class="draw" pathLength="1" d="M9.3 24.3c3.5 1.4 7.1 2 10.7 2s7.2-.6 10.7-2M12.6 29.1c2.4.9 4.9 1.3 7.4 1.3s5-.4 7.4-1.3" stroke="#F6F1E7" stroke-width="1.4" />
+        </g>
+      </svg>
+            <span class="hero-brand-name split-letters">Webnest Studio</span>
+            <span class="hero-brand-loc">· Lahore</span>
+          </div>
+
+          <h1 class="hero-title split-words">We build websites, AI chatbots and <em>WhatsApp ordering</em> that bring Lahore businesses more customers.</h1>
+
+          <p class="hero-sub hero-fade">We build the online home your business grows in, for cafés, clinics and shops from DHA to Gulberg.</p>
+
+          <div class="hero-actions hero-fade">
+            <a class="btn btn-green magnetic" href="#work">
+              <span>See our work</span><svg class="ico" aria-hidden="true"><use href="#arrow" /></svg>
+            </a>
+            <a class="btn btn-gold magnetic" href="https://wa.me/[WHATSAPP NUMBER]" target="_blank" rel="noopener">
+              <svg class="ico" aria-hidden="true"><use href="#wa" /></svg><span>WhatsApp us</span>
+            </a>
+          </div>
+
+          <ul class="hero-stats hero-fade" aria-label="Quick facts">
+            <li><strong><span data-count="3">3</span></strong><span>languages: English, Urdu &amp; Roman Urdu</span></li>
+            <li><strong><span data-count="2">2</span>–<span data-count="3">3</span> wks</strong><span>from first call to launch</span></li>
+            <li><strong>Rs <span data-count="45000">45,000</span></strong><span>websites start from</span></li>
+          </ul>
+        </div>
+
+        <!-- 3D floating device mockups (mouse-parallax tilt) -->
+        <div class="hero-visual" id="heroVisual" role="img" aria-label="A laptop and phone showing an example café website, with a customer placing an order on WhatsApp">
+          <div class="devices" id="devices">
+            <div class="laptop">
+              <div class="laptop-lid">
+                <div class="laptop-screen">
+                  <div class="mini-browser">
+                    <span></span><span></span><span></span>
+                    <div class="mini-url">yourcafe.pk</div>
+                  </div>
+                  <div class="mini-site">
+                    <div class="mini-nav"><b>Your Café</b><i></i><i></i><i></i><em>Order</em></div>
+                    <div class="mini-hero">
+                      <div>
+                        <small>Gulberg · Open till 1am</small>
+                        <h3>Fresh chai,<br /><em>warm</em> crumbs.</h3>
+                        <span class="mini-btn">Order on WhatsApp</span>
+                      </div>
+                      <svg class="mini-cup" viewBox="0 0 120 110" aria-hidden="true">
+                        <circle cx="60" cy="62" r="44" fill="#EFE6D4" />
+                        <g fill="none" stroke="#1F3D2B" stroke-width="3" stroke-linecap="round">
+                          <path class="steam" d="M48 36c-4-6 4-9 0-15M60 36c-4-6 4-9 0-15M72 36c-4-6 4-9 0-15" />
+                        </g>
+                        <path d="M34 46h52v16a26 26 0 01-52 0z" fill="#1F3D2B" />
+                        <path d="M86 52h5a9 9 0 010 18h-7" fill="none" stroke="#1F3D2B" stroke-width="4" />
+                        <path d="M40 52h40" stroke="#C9A227" stroke-width="3" />
+                      </svg>
+                    </div>
+                    <div class="mini-cards">
+                      <div><i class="t1"></i><b>Doodh Patti</b><span>Rs 250</span></div>
+                      <div><i class="t2"></i><b>Club Sandwich</b><span>Rs 650</span></div>
+                      <div><i class="t3"></i><b>Lava Cake</b><span>Rs 550</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="laptop-base"></div>
+            </div>
+
+            <div class="phone">
+              <div class="phone-screen">
+                <div class="wa-top"><span class="wa-av"></span><div><b>Your Café</b><small>online</small></div></div>
+                <div class="wa-body">
+                  <p class="wa-msg in">Assalam-o-Alaikum! 2 doodh patti and 1 club sandwich please</p>
+                  <p class="wa-msg out">Wa Alaikum Salam! Order confirmed: Rs 1,150. Ready in 15 min</p>
+                  <p class="wa-msg in">Shukriya!</p>
+                  <p class="wa-typing"><i></i><i></i><i></i></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="float-chip chip-a"><svg class="ico"><use href="#wa" /></svg> New order received</div>
+            <div class="float-chip chip-b"><svg class="ico"><use href="#check" /></svg> Booking confirmed</div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#assistant" aria-label="Scroll to the chatbot demo"><span></span></a>
+    </section>
+
+    <!-- Organic wave divider: cream → green -->
+    <div class="divider" style="--from: var(--cream); --to: var(--green);" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 60C180 20 360 10 560 38s380 52 600 22 220-40 280-34V90H0z" /></svg>
+    </div>
+
+    <!-- ===================================================================
+         3. LIVE CHATBOT DEMO
+         =================================================================== -->
+    <section class="section section-green assistant" id="assistant">
+      <svg class="deco deco-leaf parallax" data-speed="-0.15" data-rot="18" aria-hidden="true"><use href="#leaf" /></svg>
+      <div class="container assistant-grid">
+        <div class="assistant-copy" data-reveal>
+          <p class="eyebrow eyebrow-light">Live demo</p>
+          <h2 class="h2">Try our AI assistant demo</h2>
+          <p class="lede">This is the kind of assistant we build for your website and WhatsApp. It answers customers at 2am, speaks their language and sends warm leads straight to you.</p>
+          <ul class="ticks">
+            <li><svg aria-hidden="true"><use href="#check" /></svg>Replies in English, Urdu and Roman Urdu</li>
+            <li><svg aria-hidden="true"><use href="#check" /></svg>Trained on your menu, services and prices</li>
+            <li><svg aria-hidden="true"><use href="#check" /></svg>Hands serious customers over to WhatsApp</li>
+          </ul>
+          <p class="fineprint">This demo runs on simple scripted replies so you can try it instantly. Client chatbots are trained on your own business.</p>
+        </div>
+
+        <div class="chat glass" id="chat" data-reveal>
+          <div class="chat-head">
+            <div class="chat-av"><svg><use href="#logo" /></svg></div>
+            <div class="chat-id">
+              <b>Webnest Assistant</b>
+              <small><i class="dot-live"></i> Online · demo</small>
+            </div>
+            <button class="chat-sound" id="chatSound" type="button" aria-pressed="false" aria-label="Notification sound: off">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor" /><path class="wave-on" d="M16 9a4 4 0 010 6M18.5 6.5a8 8 0 010 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /><path class="wave-off" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+            </button>
+          </div>
+
+          <div class="chat-log" id="chatLog" role="log" aria-live="polite" data-lenis-prevent></div>
+
+          <div class="chat-quick" id="chatQuick" aria-label="Suggested questions">
+            <button type="button" data-q="build">What do you build?</button>
+            <button type="button" data-q="price">How much does a website cost?</button>
+            <button type="button" data-q="time">How long does it take?</button>
+            <button type="button" data-q="whatsapp">Do you do WhatsApp ordering?</button>
+            <button type="button" data-q="book">Book a call</button>
+          </div>
+
+          <form class="chat-form" id="chatForm" autocomplete="off">
+            <label class="sr-only" for="chatInput">Type a question</label>
+            <input id="chatInput" type="text" placeholder="Ask anything… e.g. “website kitne ki hai?”" maxlength="200" />
+            <button type="submit" class="chat-send" aria-label="Send"><svg aria-hidden="true"><use href="#arrow" /></svg></button>
+          </form>
+
+          <a class="chat-wa" href="https://wa.me/[WHATSAPP NUMBER]" target="_blank" rel="noopener">
+            <svg class="ico" aria-hidden="true"><use href="#wa" /></svg> Continue on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" style="--from: var(--green); --to: var(--cream);" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 30c220 40 420 52 640 26S1080 0 1260 18c80 8 140 22 180 32V90H0z" /></svg>
+    </div>
+
+    <!-- ===================================================================
+         4. FEATURED CASE STUDY: THE BRAND STORE (pinned before/after wipe)
+         =================================================================== -->
+    <section class="case" id="work">
+      <div class="case-pin" id="casePin">
+        <div class="container case-grid">
+          <div class="case-copy" data-reveal>
+            <p class="eyebrow">Featured case study</p>
+            <h2 class="h2">The Brand Store</h2>
+            <p class="case-meta">thebrandstore.pk · Laptop batteries &amp; mobile accessories</p>
+
+            <!-- [CHECK] The challenge text below is a draft. Edit it to match the real story. -->
+            <div class="case-block">
+              <h3>The challenge</h3>
+              <p>Customers need to be sure a battery or accessory fits their exact device before they buy, so questions came in all day, and every one of them deserved a quick answer.</p>
+            </div>
+            <div class="case-block">
+              <h3>What we built</h3>
+              <p>A clean online store with built-in live chat and one-tap WhatsApp enquiries, so shoppers can ask, get answers and order in one place.</p>
+            </div>
+
+            <!-- Replace [RESULT 1] etc. with a number (e.g. 120) to make it count up.
+                 Put symbols like + or % in data-suffix. -->
+            <ul class="case-stats">
+              <li><strong><span data-count="[RESULT 1]" data-suffix="">[RESULT 1]</span></strong><span>[RESULT 1 LABEL]</span></li>
+              <li><strong><span data-count="[RESULT 2]" data-suffix="">[RESULT 2]</span></strong><span>[RESULT 2 LABEL]</span></li>
+              <li><strong><span data-count="[RESULT 3]" data-suffix="">[RESULT 3]</span></strong><span>[RESULT 3 LABEL]</span></li>
+            </ul>
+
+            <a class="link-arrow" href="https://thebrandstore.pk" target="_blank" rel="noopener">Visit site <svg aria-hidden="true"><use href="#arrow" /></svg></a>
+          </div>
+
+          <!-- Before / after browser frame. To use real screenshots, replace the
+               .shot-illustration blocks with <img src="images/before.jpg" alt="…"> -->
+          <div class="case-visual" data-reveal>
+            <div class="browser">
+              <div class="browser-bar"><span></span><span></span><span></span><div class="browser-url">thebrandstore.pk</div></div>
+              <div class="browser-view" id="caseView">
+                <!-- BEFORE -->
+                <div class="shot shot-before">
+                  <div class="shot-illustration before-ill">
+                    <div class="bf-title">Messages <small>(unread)</small></div>
+                    <div class="bf-row"><i></i><div><b></b><span>Is this battery right for my laptop?</span></div></div>
+                    <div class="bf-row"><i></i><div><b></b><span>Price? Delivery to Multan?</span></div></div>
+                    <div class="bf-row"><i></i><div><b></b><span>Charger available hai?</span></div></div>
+                    <div class="bf-row"><i></i><div><b></b><span>Hello?? Anyone there</span></div></div>
+                    <div class="bf-row"><i></i><div><b></b><span>Model number bhej diya hai</span></div></div>
+                  </div>
+                  <span class="shot-tag">Before</span>
+                </div>
+                <!-- AFTER (revealed by the wipe) -->
+                <div class="shot shot-after" id="shotAfter">
+                  <div class="shot-illustration after-ill">
+                    <div class="af-nav"><b>The Brand Store</b><span>Batteries</span><span>Chargers</span><span>Accessories</span><i></i></div>
+                    <div class="af-hero">
+                      <div><small>Find the right fit</small><h4>Batteries for every laptop.</h4><span class="af-search">Search your laptop model…</span></div>
+                      <svg viewBox="0 0 100 70" aria-hidden="true"><rect x="10" y="18" width="74" height="36" rx="6" fill="#1F3D2B" /><rect x="84" y="28" width="6" height="16" rx="2" fill="#1F3D2B" /><rect x="18" y="26" width="44" height="20" rx="3" fill="#C9A227" /><path d="M40 28l-6 10h8l-4 8" stroke="#1F3D2B" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                    </div>
+                    <div class="af-grid"><div></div><div></div><div></div><div></div></div>
+                    <div class="af-chat"><span>Hi! Which laptop model?</span><i></i></div>
+                    <div class="af-wa"><svg class="ico"><use href="#wa" /></svg></div>
+                  </div>
+                  <span class="shot-tag shot-tag-after">After</span>
+                </div>
+                <span class="wipe-handle" id="wipeHandle" aria-hidden="true"></span>
+              </div>
+            </div>
+            <p class="case-hint" aria-hidden="true">Keep scrolling to see the transformation</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. SERVICES
+         =================================================================== -->
+    <section class="section section-cream2 services" id="services">
+      <svg class="deco deco-twig parallax" data-speed="0.2" aria-hidden="true"><use href="#twig" /></svg>
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Services</p>
+          <h2 class="h2">Everything your business needs to grow online</h2>
+          <p class="lede">Pick one piece or let us build the whole nest. Everything is designed for how people in Lahore actually buy: on their phones, over WhatsApp.</p>
+        </header>
+
+        <div class="services-grid" data-stagger>
+          <article class="card service tilt">
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" x="3" y="4" width="18" height="12" rx="2" /><path pathLength="1" d="M8 20h8M12 16v4" /><path pathLength="1" d="M7 8h6M7 11h4" /></svg></div>
+            <p class="service-tag">Get online</p>
+            <h3>Websites &amp; online stores</h3>
+            <ul>
+              <li>Business websites and landing pages</li>
+              <li>Shopify and WooCommerce stores with COD, JazzCash and Easypaisa</li>
+              <li>Website redesigns</li>
+            </ul>
+          </article>
+
+          <article class="card service tilt">
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M4 5h16v10H9l-5 4z" /><path pathLength="1" d="M12 7.5v5M9.5 10h5" /></svg></div>
+            <p class="service-tag">Automate</p>
+            <h3>AI chatbots &amp; automations</h3>
+            <ul>
+              <li>AI chatbots for websites and WhatsApp in English, Urdu and Roman Urdu</li>
+              <li>Instant lead replies, review requests and daily reports</li>
+            </ul>
+          </article>
+
+          <article class="card service tilt">
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z" /><circle pathLength="1" cx="12" cy="10" r="2.5" /></svg></div>
+            <p class="service-tag">Get found</p>
+            <h3>Google &amp; local SEO</h3>
+            <ul>
+              <li>Google Business Profile setup</li>
+              <li>Local SEO so nearby customers find you first</li>
+            </ul>
+          </article>
+
+          <article class="card service tilt">
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 3l7 7-7 11-7-11z" /><circle pathLength="1" cx="12" cy="10" r="1.8" /><path pathLength="1" d="M12 12v9" /></svg></div>
+            <p class="service-tag">Brand</p>
+            <h3>Look the part</h3>
+            <ul>
+              <li>Logos and menus</li>
+              <li>Social media templates</li>
+              <li>Ad copy that sounds like you</li>
+            </ul>
+          </article>
+
+          <article class="card service tilt">
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M2 9l10-5 10 5-10 5z" /><path pathLength="1" d="M6 11v5c3 2.5 9 2.5 12 0v-5" /></svg></div>
+            <p class="service-tag">Teach</p>
+            <h3>Workshops &amp; webinars</h3>
+            <ul>
+              <li>Hands-on sessions for owners and teams</li>
+              <li>Learn to run your own store with confidence</li>
+            </ul>
+          </article>
+
+          <article class="card service service-extra tilt">
+            <div class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="12" r="9" /><path pathLength="1" d="M12 8v8M8 12h8" /></svg></div>
+            <p class="service-tag">Also on request</p>
+            <h3>When you need more</h3>
+            <ul>
+              <li>Simple mobile apps and dashboards</li>
+              <li>Courier booking and payment automation</li>
+              <li>Meta and Google ad campaigns</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" style="--from: var(--cream-2); --to: var(--green);" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 50c160-30 300-40 470-18s320 50 520 34 300-52 450-46V90H0z" /></svg>
+    </div>
+
+    <!-- ===================================================================
+         6. INDUSTRY MINI DEMOS
+         =================================================================== -->
+    <section class="section section-green demos" id="demos">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow eyebrow-light">See it for your business</p>
+          <h2 class="h2">Tap a demo. Picture your business in it.</h2>
+          <p class="lede">Three small, working examples of what we build. Open one and try it like your customer would.</p>
+        </header>
+
+        <div class="demos-grid" data-stagger>
+          <button class="demo-card tilt" type="button" data-demo="demoCafe">
+            <div class="demo-art">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle cx="60" cy="64" r="46" fill="#2C5139" />
+                <g fill="none" stroke="#E6C65A" stroke-width="2.6" stroke-linecap="round">
+                  <path class="steam" d="M46 36c-4-6 4-9 0-15M60 36c-4-6 4-9 0-15M74 36c-4-6 4-9 0-15" />
+                </g>
+                <path d="M32 48h56v18a28 28 0 01-56 0z" fill="#F6F1E7" />
+                <path d="M88 54h6a10 10 0 010 20h-8" fill="none" stroke="#F6F1E7" stroke-width="4.5" />
+                <path d="M38 56h44" stroke="#C9A227" stroke-width="3" />
+                <path d="M26 100h68" stroke="#F6F1E7" stroke-width="3" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="demo-kicker">Cafés &amp; restaurants</span>
+            <h3>Menu with WhatsApp ordering</h3>
+            <span class="demo-open">Open demo <svg aria-hidden="true"><use href="#arrow" /></svg></span>
+          </button>
+
+          <button class="demo-card tilt" type="button" data-demo="demoClinic">
+            <div class="demo-art">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle cx="60" cy="60" r="46" fill="#2C5139" />
+                <rect x="34" y="34" width="52" height="52" rx="16" fill="#F6F1E7" />
+                <path d="M54 46h12v8h8v12h-8v8H54v-8h-8V54h8z" fill="#C9A227" />
+                <path class="pulse-line" d="M14 92h24l6-10 8 18 6-8h48" fill="none" stroke="#E6C65A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" pathLength="1" />
+              </svg>
+            </div>
+            <span class="demo-kicker">Dental, skin &amp; physio clinics</span>
+            <h3>Online appointment booking</h3>
+            <span class="demo-open">Open demo <svg aria-hidden="true"><use href="#arrow" /></svg></span>
+          </button>
+
+          <button class="demo-card tilt" type="button" data-demo="demoShop">
+            <div class="demo-art">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle cx="60" cy="62" r="46" fill="#2C5139" />
+                <path d="M46 46v-6a14 14 0 0128 0v6" fill="none" stroke="#E6C65A" stroke-width="3.5" stroke-linecap="round" />
+                <path d="M32 44h56l-4 50H36z" fill="#F6F1E7" />
+                <path d="M32 44h56l-1 10H33z" fill="#C9A227" />
+                <circle cx="76" cy="80" r="9" fill="#1F3D2B" />
+                <path d="M72 80l3 3 5-6" fill="none" stroke="#F6F1E7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <span class="demo-kicker">Clothing &amp; Instagram brands</span>
+            <h3>A storefront that sells</h3>
+            <span class="demo-open">Open demo <svg aria-hidden="true"><use href="#arrow" /></svg></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" style="--from: var(--green); --to: var(--cream);" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 22c200 46 380 60 600 36S1020 6 1200 14c100 4 180 18 240 30V90H0z" /></svg>
+    </div>
+
+    <!-- ===================================================================
+         7. PACKAGES
+         =================================================================== -->
+    <section class="section packages" id="packages">
+      <div class="packages-bg parallax" data-speed="0.25" aria-hidden="true"><span></span><span></span></div>
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Packages</p>
+          <h2 class="h2">Clear prices. No surprises.</h2>
+          <p class="lede">Every project starts with a free call and a fixed quote. Prices are starting points in PKR.</p>
+        </header>
+
+        <!-- [CHECK] Inclusions and timelines below are drafts. Edit to match your offer. -->
+        <div class="packages-grid" data-stagger>
+          <article class="card price glass tilt">
+            <h3>Business Website</h3>
+            <p class="price-amt"><small>from</small> Rs <span data-count="45000">45,000</span></p>
+            <p class="price-for">For cafés, clinics and service businesses</p>
+            <ul>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>Up to 5 custom-designed pages</li>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>Mobile-first, fast and secure</li>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>WhatsApp button and contact form</li>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>Google Maps and basic SEO</li>
+            </ul>
+            <dl class="price-meta"><div><dt>Timeline</dt><dd>2–3 weeks</dd></div><div><dt>Payment</dt><dd>50% deposit to start</dd></div></dl>
+            <a class="btn btn-outline magnetic" href="https://wa.me/[WHATSAPP NUMBER]" target="_blank" rel="noopener"><span>Get a quote</span></a>
+          </article>
+
+          <article class="card price glass price-popular tilt">
+            <span class="badge">Most popular</span>
+            <h3>Online Store</h3>
+            <p class="price-amt"><small>from</small> Rs <span data-count="90000">90,000</span></p>
+            <p class="price-for">For shops and Instagram brands ready to sell 24/7</p>
+            <ul>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>Shopify or WooCommerce store</li>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>COD, JazzCash and Easypaisa</li>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>Product setup and categories</li>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>WhatsApp enquiries and live chat</li>
+            </ul>
+            <dl class="price-meta"><div><dt>Timeline</dt><dd>3–4 weeks</dd></div><div><dt>Payment</dt><dd>50% deposit to start</dd></div></dl>
+            <a class="btn btn-gold magnetic" href="https://wa.me/[WHATSAPP NUMBER]" target="_blank" rel="noopener"><span>Start my store</span></a>
+          </article>
+
+          <article class="card price glass tilt">
+            <h3>WhatsApp + AI Add-on</h3>
+            <p class="price-amt"><small>from</small> Rs <span data-count="20000">20,000</span></p>
+            <p class="price-for">Add to any website or store</p>
+            <ul>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>AI chatbot trained on your business</li>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>English, Urdu and Roman Urdu</li>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>WhatsApp ordering flow</li>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>Instant replies to new leads</li>
+            </ul>
+            <dl class="price-meta"><div><dt>Timeline</dt><dd>About 1 week</dd></div><div><dt>Payment</dt><dd>50% deposit to start</dd></div></dl>
+            <a class="btn btn-outline magnetic" href="https://wa.me/[WHATSAPP NUMBER]" target="_blank" rel="noopener"><span>Add AI</span></a>
+          </article>
+
+          <article class="card price glass tilt">
+            <h3>Care Plan</h3>
+            <p class="price-amt"><small>from</small> Rs <span data-count="12000">12,000</span><small>/month</small></p>
+            <p class="price-for">So your site stays fast, safe and fresh</p>
+            <ul>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>Updates, backups and monitoring</li>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>Monthly content changes</li>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>Simple monthly report</li>
+              <li><svg aria-hidden="true"><use href="#check" /></svg>Priority WhatsApp support</li>
+            </ul>
+            <dl class="price-meta"><div><dt>Timeline</dt><dd>Starts at launch</dd></div><div><dt>Payment</dt><dd>50% deposit to start</dd></div></dl>
+            <a class="btn btn-outline magnetic" href="https://wa.me/[WHATSAPP NUMBER]" target="_blank" rel="noopener"><span>Ask about care</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. HOW IT WORKS (line draws on scroll, steps light up)
+         =================================================================== -->
+    <section class="section section-cream2 process" id="process">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">How it works</p>
+          <h2 class="h2">From first chat to launch in weeks, not months</h2>
+        </header>
+
+        <ol class="timeline" id="timeline">
+          <li class="timeline-line" aria-hidden="true"><span id="timelineFill"></span></li>
+          <li class="step">
+            <span class="step-dot">1</span>
+            <h3>Free call</h3>
+            <p>We learn about your business, your customers and what you want more of.</p>
+          </li>
+          <li class="step">
+            <span class="step-dot">2</span>
+            <h3>Design</h3>
+            <p>You see your site before it is built and we refine it together.</p>
+          </li>
+          <li class="step">
+            <span class="step-dot">3</span>
+            <h3>Launch in 2–3 weeks</h3>
+            <p>We build, test on every phone and go live, then show you how it works.</p>
+          </li>
+          <li class="step">
+            <span class="step-dot">4</span>
+            <h3>Ongoing care</h3>
+            <p>Updates, new menus, fresh offers. We stay close so you can keep growing.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="divider" style="--from: var(--cream-2); --to: var(--cream);" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 40c240-34 470-30 720 0s470 36 720 4V90H0z" /></svg>
+    </div>
+
+    <!-- ===================================================================
+         9. ABOUT THE FOUNDER
+         =================================================================== -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-photo" data-reveal>
+          <!-- [YOUR PHOTO] Replace this whole <div class="photo-frame"> with:
+               <img class="photo-frame" src="images/kinza.jpg" alt="Kinza Amjad, founder of Webnest Studio" width="480" height="600" loading="lazy"> -->
+          <div class="photo-frame" role="img" aria-label="[YOUR PHOTO]: photo of Kinza Amjad">
+            <svg viewBox="0 0 200 240" aria-hidden="true">
+              <defs><linearGradient id="pf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C5139" /><stop offset="1" stop-color="#1F3D2B" /></linearGradient></defs>
+              <rect width="200" height="240" fill="url(#pf)" />
+              <circle cx="100" cy="92" r="34" fill="#EFE6D4" opacity=".9" />
+              <path d="M40 240c4-46 30-70 60-70s56 24 60 70z" fill="#EFE6D4" opacity=".9" />
+              <g fill="none" stroke="#C9A227" stroke-width="1.4" stroke-linecap="round" opacity=".7">
+                <path d="M20 40c20-6 34-20 40-36M150 210c14-12 30-16 46-12" />
+              </g>
+            </svg>
+            <span class="photo-label">[YOUR PHOTO]</span>
+          </div>
+          <svg class="about-nest" aria-hidden="true"><use href="#logo" /></svg>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow">Meet the founder</p>
+          <h2 class="h2">Hi, I'm Kinza.</h2>
+          <!-- [YOUR STORY] Edit this story so it sounds like you. -->
+          <p class="lede">I'm a 19-year-old developer from Lahore, and I started Webnest Studio because so many of the places I love here, the cafés, the clinics, the little shops, deserve to be found as easily online as they are on the street.</p>
+          <p>[YOUR STORY: one or two lines on how you started building, what you've learned, and why you care about local businesses.]</p>
+          <p>When you work with Webnest, you work with me directly: one person who answers your messages, explains everything simply and treats your business like it's my own.</p>
+          <p class="signature">Kinza Amjad <span>Founder, Webnest Studio</span></p>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" style="--from: var(--cream); --to: var(--green);" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 58c180-24 360-40 560-26s400 46 600 30 220-30 280-34V90H0z" /></svg>
+    </div>
+
+    <!-- ===================================================================
+         10. WORKSHOPS
+         =================================================================== -->
+    <section class="section section-green workshops" id="workshops">
+      <svg class="deco deco-leaf-2 parallax" data-speed="-0.2" data-rot="-30" aria-hidden="true"><use href="#leaf" /></svg>
+      <div class="container workshop-card glass-dark" data-reveal>
+        <div class="workshop-copy">
+          <p class="eyebrow eyebrow-light">Workshops</p>
+          <h2 class="h2">Learn to build your own online store</h2>
+          <p class="lede">A friendly, practical webinar for owners and small teams. No coding needed. Leave with a store plan you can launch.</p>
+          <a class="btn btn-gold magnetic" href="[FORM LINK]" target="_blank" rel="noopener"><span>Join the interest list</span><svg class="ico" aria-hidden="true"><use href="#arrow" /></svg></a>
+        </div>
+        <ul class="workshop-facts">
+          <li><span>Starts</span><b>February 2027</b></li>
+          <li><span>Where</span><b>Online</b></li>
+          <li><span>Seats</span><b>Limited</b></li>
+          <li><span>Fee</span><b>from Rs <span data-count="1500">1,500</span></b></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         11. CONTACT / FINAL CTA (big headline reveals on scroll)
+         =================================================================== -->
+    <section class="contact" id="contact">
+      <div class="contact-glow parallax" data-speed="0.3" aria-hidden="true"></div>
+      <div class="container contact-inner">
+        <p class="eyebrow eyebrow-light" data-reveal>Contact</p>
+        <h2 class="contact-title split-chars-scroll">Let's build your online <em>home</em></h2>
+        <p class="lede contact-lede" data-reveal>Tell us about your business on WhatsApp. We usually reply the same day, and the first call is always free.</p>
+        <div class="contact-actions" data-reveal>
+          <a class="btn btn-gold btn-lg magnetic" href="https://wa.me/[WHATSAPP NUMBER]" target="_blank" rel="noopener">
+            <svg class="ico" aria-hidden="true"><use href="#wa" /></svg><span>WhatsApp us</span>
+          </a>
+          <a class="btn btn-ghost-light magnetic" href="mailto:kinzaamjad35@gmail.com"><span>kinzaamjad35@gmail.com</span></a>
+          <a class="btn btn-ghost-light magnetic" href="[INSTAGRAM LINK]" target="_blank" rel="noopener"><span>Instagram</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================
+       12. FOOTER
+       =================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-word" aria-hidden="true"><span>Webnest</span></p>
+      <div class="footer-row">
+        <a href="#top" class="brand brand-light" aria-label="Webnest Studio, back to top">
+          <svg class="brand-mark"><use href="#logo" /></svg>
+          <span class="brand-name">Webnest <em>Studio</em></span>
+        </a>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="#work">Work</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#workshops">Workshops</a><a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-base">
+        <span>Made in Lahore <svg class="footer-leaf" aria-hidden="true"><use href="#leaf" /></svg></span>
+        <span>© 2026 Webnest Studio</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a class="wa-float" href="https://wa.me/[WHATSAPP NUMBER]" target="_blank" rel="noopener" aria-label="Chat with Webnest Studio on WhatsApp">
+    <svg aria-hidden="true"><use href="#wa" /></svg>
+  </a>
+
+  <!-- ===================================================================
+       DEMO MODALS
+       =================================================================== -->
+
+  <!-- (a) Café menu with WhatsApp ordering -->
+  <dialog class="modal" id="demoCafe" aria-labelledby="demoCafeTitle">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" aria-label="Close demo">×</button>
+      <div class="modal-copy">
+        <p class="eyebrow">Café demo</p>
+        <h2 id="demoCafeTitle">Your menu, one tap from an order</h2>
+        <p>Add a few items and tap <b>Order on WhatsApp</b>. The order arrives in your WhatsApp already written, with totals. No app, no commission.</p>
+      </div>
+      <div class="device-phone">
+        <div class="device-phone-screen" data-lenis-prevent>
+          <div class="cafe" id="cafeApp">
+            <header class="cafe-head">
+              <small>Gulberg III · Open now</small>
+              <h3>Your Café</h3>
+              <div class="cafe-tabs" role="tablist" aria-label="Menu categories">
+                <button type="button" class="is-on" data-cat="all">All</button>
+                <button type="button" data-cat="chai">Chai</button>
+                <button type="button" data-cat="bites">Bites</button>
+                <button type="button" data-cat="sweet">Sweet</button>
+              </div>
+            </header>
+            <ul class="cafe-menu" id="cafeMenu"></ul>
+            <button type="button" class="cafe-bar" id="cafeBar" disabled>
+              <svg class="ico" aria-hidden="true"><use href="#wa" /></svg>
+              <span id="cafeBarText">Add items to order</span>
+            </button>
+            <!-- WhatsApp preview that slides in -->
+            <div class="cafe-wa" id="cafeWa" aria-hidden="true">
+              <div class="wa-top"><button type="button" class="cafe-back" id="cafeBack" aria-label="Back to menu">‹</button><span class="wa-av"></span><div><b>Your Café</b><small>online</small></div></div>
+              <div class="wa-body"><p class="wa-msg out" id="cafeWaMsg"></p><p class="wa-msg in" id="cafeWaReply">Order received! Ready in 15 minutes</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- (b) Clinic appointment booking -->
+  <dialog class="modal" id="demoClinic" aria-labelledby="demoClinicTitle">
+    <div class="modal-panel modal-wide">
+      <button class="modal-close" type="button" aria-label="Close demo">×</button>
+      <div class="modal-copy">
+        <p class="eyebrow">Clinic demo</p>
+        <h2 id="demoClinicTitle">Patients book themselves, day or night</h2>
+        <p>Pick a treatment, a day and a free slot. Your front desk gets fewer calls and patients get a WhatsApp reminder.</p>
+      </div>
+      <div class="device-browser">
+        <div class="browser-bar"><span></span><span></span><span></span><div class="browser-url">yourclinic.pk/book</div></div>
+        <div class="clinic" id="clinicApp" data-lenis-prevent>
+          <div class="clinic-step" id="clinicForm">
+            <div class="clinic-head">
+              <span class="clinic-logo">+</span>
+              <div><h3>Your Clinic</h3><small>DHA Phase 5 · Dental &amp; Skin</small></div>
+            </div>
+            <fieldset>
+              <legend>1. Treatment</legend>
+              <div class="chips" id="clinicServices">
+                <button type="button" class="chip is-on">Check-up</button>
+                <button type="button" class="chip">Scaling &amp; polish</button>
+                <button type="button" class="chip">Whitening</button>
+                <button type="button" class="chip">Skin consultation</button>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>2. Day</legend>
+              <div class="chips chips-days" id="clinicDays"></div>
+            </fieldset>
+            <fieldset>
+              <legend>3. Time</legend>
+              <div class="chips chips-slots" id="clinicSlots"></div>
+            </fieldset>
+            <button type="button" class="btn btn-green clinic-confirm" id="clinicConfirm" disabled><span>Choose a time</span></button>
+          </div>
+          <div class="clinic-done" id="clinicDone" hidden>
+            <div class="done-tick"><svg aria-hidden="true"><use href="#check" /></svg></div>
+            <h3>Appointment confirmed</h3>
+            <p id="clinicSummary"></p>
+            <p class="muted">A reminder will be sent on WhatsApp the day before.</p>
+            <button type="button" class="btn btn-outline" id="clinicReset"><span>Book another</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- (c) Clothing storefront -->
+  <dialog class="modal" id="demoShop" aria-labelledby="demoShopTitle">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" aria-label="Close demo">×</button>
+      <div class="modal-copy">
+        <p class="eyebrow">Clothing demo</p>
+        <h2 id="demoShopTitle">From Instagram scroll to checkout</h2>
+        <p>Filter the collection, pick a size and add to bag. Cash on Delivery, JazzCash and Easypaisa built in.</p>
+      </div>
+      <div class="device-phone">
+        <div class="device-phone-screen" data-lenis-prevent>
+          <div class="shop" id="shopApp">
+            <header class="shop-head">
+              <h3>Your Boutique</h3>
+              <span class="shop-bag" aria-live="polite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7z" fill="none" stroke="currentColor" stroke-width="1.6" /><path d="M9 8V6a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="1.6" /></svg><b id="shopCount">0</b><span class="sr-only"> items in bag</span></span>
+            </header>
+            <div class="shop-banner"><small>New season</small><b>Lawn Edit '27</b></div>
+            <div class="cafe-tabs shop-tabs" aria-label="Filter collection">
+              <button type="button" class="is-on" data-cat="all">All</button>
+              <button type="button" data-cat="lawn">Lawn</button>
+              <button type="button" data-cat="kurta">Kurtas</button>
+              <button type="button" data-cat="dupatta">Dupattas</button>
+            </div>
+            <ul class="shop-grid" id="shopGrid"></ul>
+            <div class="shop-pay"><span>Cash on Delivery</span><span>JazzCash</span><span>Easypaisa</span></div>
+            <div class="shop-toast" id="shopToast" role="status"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ============ Scripts: GSAP + ScrollTrigger + Lenis (CDN), then ours ============ -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
