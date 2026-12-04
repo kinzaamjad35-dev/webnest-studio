@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude demo websites · Webnest Studio</title>
+<meta name="description" content="A second set of sample websites for cafés, salons, clinics and academies in Lahore, built with Claude for comparison.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1F3D2B">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1F3D2B;--cream:#F6F1E7;--gold:#876A10;--ink:#26261F;--muted:#5B5A52;--fh:"Fraunces",Georgia,serif;--fb:"DM Sans",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;font-family:var(--fb);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}h1,h2,h3{font-family:var(--fh);line-height:1.15;margin:0}
+.wrap{width:min(980px,100% - 40px);margin-inline:auto}
+header{padding:22px 0;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-family:var(--fh);font-weight:700;font-size:1.15rem;text-decoration:none}
+.back{font-size:.9rem;font-weight:600;color:var(--green);text-decoration:none}
+h1{font-size:clamp(2rem,7vw,3.4rem);font-weight:600;margin:28px 0 10px}
+h1 em{color:var(--gold);font-style:italic}
+.lead{color:var(--muted);max-width:48ch;margin:0 0 36px}
+.grid{display:grid;gap:16px;grid-template-columns:1fr;margin-bottom:64px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+.card{display:block;text-decoration:none;background:#FCFAF5;border:1px solid #E8DFCC;border-radius:22px;padding:26px 24px;box-shadow:0 16px 40px -24px rgba(31,61,43,.3);transition:transform .25s}
+.card:hover{transform:translateY(-4px)}
+.ey{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+.card h2{font-size:1.45rem;margin:8px 0 6px}
+.card p{color:var(--muted);margin:0 0 12px}
+.go{font-weight:700;color:var(--green)}
+footer{padding:0 0 48px;color:var(--muted);font-size:.85rem}
+footer a{color:var(--green);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="https://webneststudio.co/">🪺 Webnest Studio</a>
+  <a class="back" href="https://webneststudio.co/demos/">← Other demos</a>
+</header>
+<h1>Claude’s sample <em>websites</em></h1>
+<p class="lead">A second set of fictional Lahore businesses, built for comparison with the Webnest demos. Tap one to open it.</p>
+<div class="grid">
+  <a class="card" href="cafe.html"><span class="ey">Café · DHA Phase 6</span><h2>Daalchini Coffee Co.</h2><p>Specialty café with table QR ordering.</p><span class="go">View demo →</span></a>
+  <a class="card" href="salon.html"><span class="ey">Salon · Gulberg III</span><h2>Gulnaar Bridal &amp; Beauty</h2><p>Bridal salon with appointment booking.</p><span class="go">View demo →</span></a>
+  <a class="card" href="clinic.html"><span class="ey">Clinic · DHA Phase 3</span><h2>Muskaan Dental &amp; Skin Clinic</h2><p>Dental and skin clinic with appointment slots.</p><span class="go">View demo →</span></a>
+  <a class="card" href="academy.html"><span class="ey">Academy · DHA Phase 5</span><h2>Qalam Academy</h2><p>O Level, A Level and IELTS with a timetable and admission form.</p><span class="go">View demo →</span></a>
+</div>
+<footer>These businesses are fictional samples, built with Claude. The other set is at <a href="https://webneststudio.co/demos/">webneststudio.co/demos</a>.</footer>
+</div>
+</body>
+</html>
