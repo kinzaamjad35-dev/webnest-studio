@@ -631,6 +631,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .service:hover .service-icon { background: var(--green); color: var(--gold-soft); box-shadow: 0 10px 26px -8px rgba(201, 162, 39, .65); transform: translateY(-4px) rotate(-4deg); }
 .service:hover .service-icon svg * { animation: iconDraw 1s var(--ease); }
 @keyframes iconDraw { from { stroke-dashoffset: 1; } }
+.service { display: flex; flex-direction: column; }
+.service .btn { margin-top: 1.25rem; width: 100%; }
+.service-free { box-shadow: var(--shadow-sm), 0 0 0 1px rgba(201, 162, 39, .28); }
+.packages-note { margin: 1.8rem 0 0; text-align: center; color: var(--muted); max-width: 58ch; margin-inline: auto; font-size: .98rem; }
+.packages-note a { color: var(--green); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(31, 61, 43, .25); }
+.packages-note a:hover { color: var(--gold-text); border-color: var(--gold); }
 .service-extra { background: transparent; border: 1.5px dashed rgba(31, 61, 43, .22); box-shadow: none; }
 
 /* ---------- 10. Industry demos ---------- */

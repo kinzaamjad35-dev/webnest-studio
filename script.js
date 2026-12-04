@@ -541,6 +541,12 @@
       reply: () => `<p>Wa Alaikum Assalam! How can I help today? You can ask about prices, timelines or WhatsApp ordering.</p>` },
     { id: 'hi', keys: ['hi', 'hello', 'hey', 'hiya', 'good morning', 'good evening'],
       reply: () => `<p>Hello and welcome! I can tell you what we build, what it costs and how long it takes. What would you like to know?</p>` },
+    { id: 'audit', keys: ['website check', 'free check', 'audit', 'review my site', 'check my site', 'check my website', 'look at my site'],
+      reply: () => `<p>Yes — send us the link to your site and we'll do a <b>free website check</b>, then share clear, practical notes.</p>${CTA_WA('Get a free website check', "Hi Webnest, I'd like a free website check for: ")}` },
+    { id: 'booking', keys: ['booking', 'appointment', 'salon', 'clinic', 'slot', 'slots'],
+      reply: () => `<p>Yes! For salons and clinics we build <b>online booking</b>: clients pick a day and time on their phone, and the booking lands on the business's WhatsApp, already written.</p><p>It's available as an add-on from <b>Rs 20,000</b>.</p>${CTA_WA('Ask about booking', 'Hi Webnest, I would like to know more about online booking for my salon or clinic.')}` },
+    { id: 'qr', keys: ['qr', 'qr code', 'digital menu', 'qr menu', 'qr ordering', 'table qr'],
+      reply: () => `<p>We make <b>digital menus with QR ordering</b> for cafés. A QR code on each table opens the menu on a phone, and orders go to the café's WhatsApp with items and totals.</p><p>It's available as an add-on from <b>Rs 20,000</b>.</p>${CTA_WA('Ask about a QR menu', 'Hi Webnest, I would like to know more about a digital menu and QR ordering for my café.')}` },
     { id: 'whatsapp', keys: ['whatsapp', 'whats app', 'order on', 'ordering', 'orders'],
       reply: () => `<p>Yes, it's one of our favourites! Customers browse your menu or products, tap <b>Order on WhatsApp</b>, and the order lands in your chat already written: items, quantities and total. No app, no commission.</p><p>Want to see it? Try the café demo below.</p><a class="msg-cta" href="#demos" data-open-demo="demoCafe">Open café demo →</a>` },
     { id: 'language', keys: ['urdu', 'roman', 'language', 'zaban', 'zuban', 'english'],
@@ -548,7 +554,7 @@
     { id: 'time', keys: ['how long', 'kitne din', 'kitna time', 'kab tak', 'kab', 'timeline', 'weeks', 'days', 'deadline', 'fast', 'quick', 'jaldi'],
       reply: () => `<p>Most business websites go live in <b>2–3 weeks</b>. Online stores usually take <b>3–4 weeks</b>, and a WhatsApp + AI add-on is about <b>a week</b>.</p><p>We'll give you a clear timeline on our first call.</p>` },
     { id: 'price', keys: ['price', 'prices', 'cost', 'how much', 'kitna', 'kitne', 'kitni', 'qeemat', 'keemat', 'rate', 'budget', 'charges', 'charge', 'fee', 'paise', 'package', 'packages'],
-      reply: () => `<p>Here are our starting prices:</p><p>• Business Website: from <b>Rs 45,000</b><br>• Online Store: from <b>Rs 90,000</b><br>• WhatsApp + AI Add-on: from <b>Rs 20,000</b><br>• Care Plan: from <b>Rs 12,000/month</b></p><p>You get a fixed quote after a free call, and a 50% deposit gets us started.</p>` },
+      reply: () => `<p>Here are our starting prices:</p><p>• Business Website: from <b>Rs 45,000</b><br>• Online Store: from <b>Rs 90,000</b><br>• WhatsApp + AI Add-on: from <b>Rs 20,000</b><br>• Online booking or a café QR menu, as an add-on: from <b>Rs 20,000</b><br>• Care Plan: from <b>Rs 12,000/month</b></p><p>Website checks are free. You get a fixed quote after a free call, and a 50% deposit gets us started.</p>` },
     { id: 'store', keys: ['shopify', 'woocommerce', 'store', 'shop', 'ecommerce', 'e-commerce', 'cod', 'cash on delivery', 'jazzcash', 'easypaisa', 'products'],
       reply: () => `<p>We build Shopify and WooCommerce stores with <b>Cash on Delivery, JazzCash and Easypaisa</b>, plus WhatsApp enquiries and live chat so customers can ask before they buy.</p><p>Online stores start from Rs 90,000.</p>` },
     { id: 'bot', keys: ['chatbot', 'chat bot', 'bot', 'ai', 'assistant', 'automation', 'automate'],
@@ -562,7 +568,7 @@
     { id: 'book', keys: ['book', 'call', 'meet', 'meeting', 'contact', 'talk', 'baat', 'number', 'reach', 'hire', 'start'],
       reply: () => `<p>Lovely! The quickest way is WhatsApp. Say hi and Kinza will reply personally to set up a <b>free call</b> at a time that suits you.</p>${CTA_WA('Book a free call on WhatsApp', 'Hi Webnest! I would like to book a free call about my business.')}` },
     { id: 'build', keys: ['build', 'make', 'create', 'service', 'services', 'what do you', 'offer', 'banate', 'website', 'websites', 'design', 'logo', 'menu'],
-      reply: () => `<p>We help Lahore businesses get more customers online. We build:</p><p>• Websites and landing pages<br>• Online stores with COD, JazzCash and Easypaisa<br>• AI chatbots for websites and WhatsApp<br>• WhatsApp ordering, Google profile setup and branding</p><p>What kind of business do you run?</p>` },
+      reply: () => `<p>We help Lahore businesses get more customers online. We build:</p><p>• Websites and landing pages<br>• Online stores with COD, JazzCash and Easypaisa<br>• AI chatbots for websites and WhatsApp<br>• Online booking for salons and clinics, and QR menus for cafés<br>• WhatsApp ordering, Google profile setup and branding</p><p>We also offer a free website check if you already have a site. What kind of business do you run?</p>` },
   ];
   const fallback = () => `<p>Good question! I'm only a demo, so I know the basics: what we build, prices, timelines and WhatsApp ordering. For anything else, Kinza can answer you directly.</p>${CTA_WA()}`;
 
