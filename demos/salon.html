@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rosewater Beauty Lounge · Demo by Webnest Studio</title>
+<meta name="description" content="Sample salon website with online booking, built by Webnest Studio, Lahore.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#B8506A">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF6F3;--ink:#3B2229;--muted:#7A5C63;--accent:#B8506A;--on-accent:#fff;--glass:rgba(255,248,246,.66);--glass-b:rgba(255,255,255,.75);--glass-nav:rgba(255,246,243,.85);--shadow:rgba(120,40,60,.35);--line:#EBCFD2;--soft:#FBE6E6;--band:#FBEAE6;--loader:linear-gradient(135deg,#6E2A41,#D98A9B);--hero-fallback:linear-gradient(135deg,#8a3b52,#e4a3a8);--hero-ov:linear-gradient(180deg,rgba(50,18,28,.4),rgba(50,18,28,.2) 40%,rgba(50,18,28,.82));--fh:'Cormorant Garamond',Georgia,serif;--fb:'Jost',system-ui,sans-serif;}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:auto;-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+body{margin:0;font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--fh);line-height:1.1;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,9vw,4.6rem);font-weight:700}
+h2{font-size:clamp(1.8rem,6vw,2.9rem);font-weight:700}
+h3{font-size:1.2rem;font-weight:600}
+p{margin:0}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0;position:relative;scroll-margin-top:64px}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:12px}
+.lead{color:var(--muted);max-width:56ch;margin-top:14px;font-size:1.04rem}
+.head{margin-bottom:34px}
+.glass{background:var(--glass);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border:1px solid var(--glass-b);border-radius:22px;box-shadow:0 18px 50px -22px var(--shadow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:600 1rem var(--fb);padding:14px 24px;border-radius:999px;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s;min-height:48px}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--accent);color:var(--on-accent);box-shadow:0 12px 30px -12px var(--accent)}
+.btn-p:hover{transform:translateY(-2px)}
+.btn-g{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(10px)}
+.btn-o{background:transparent;border:1.5px solid var(--accent);color:var(--accent)}
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;padding:10px 0;transition:background .3s,box-shadow .3s}
+.nav.scrolled{background:var(--glass-nav);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 6px 24px -14px var(--shadow)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-family:var(--fh);font-weight:700;font-size:1.2rem;text-decoration:none;color:#fff;display:flex;align-items:center;gap:8px}
+.nav.scrolled .logo{color:var(--ink)}
+.nav ul{display:none;list-style:none;margin:0;padding:0;gap:26px}
+.nav ul a{text-decoration:none;font-weight:500;font-size:.95rem;color:#fff}
+.nav.scrolled ul a{color:var(--ink)}
+.nav .btn{padding:10px 18px;min-height:42px;font-size:.92rem}
+@media(min-width:820px){.nav ul{display:flex}}
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;padding:110px 0 84px;position:relative}
+.hero-bg{position:absolute;inset:0;background:var(--hero-fallback)}
+.hero-bg img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover}
+.hero-bg::after{content:"";position:absolute;inset:0;background:var(--hero-ov)}
+.hero .wrap{position:relative;z-index:2}
+.hero p.sub{max-width:46ch;margin-top:16px;font-size:1.1rem;color:rgba(255,255,255,.92)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{padding:9px 16px;border-radius:999px;font-size:.88rem;font-weight:500;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.float{position:absolute;font-size:2.4rem;opacity:.9;z-index:1;filter:drop-shadow(0 8px 14px rgba(0,0,0,.25))}
+/* cards */
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:1fr}.g3{grid-template-columns:1fr}
+@media(min-width:700px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.g3{grid-template-columns:repeat(3,1fr)}}
+.card{padding:24px}
+.card .ico{font-size:2rem;margin-bottom:10px;display:block}
+.card p{color:var(--muted);font-size:.95rem;margin-top:6px}
+.band{background:var(--band)}
+.photo{border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:var(--hero-fallback);position:relative}
+.photo img{width:100%;height:100%;object-fit:cover}
+/* chips / options */
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(min-width:700px){.opts{display:flex;flex-wrap:wrap}}.tabs.opts{display:flex}
+.opt{font:500 .95rem var(--fb);padding:11px 16px;border-radius:14px;border:1.5px solid var(--line);background:rgba(255,255,255,.6);color:var(--ink);cursor:pointer;transition:all .2s;min-height:44px;text-align:left}
+.opt small{display:block;color:var(--muted);font-size:.78rem;font-weight:400}
+.opt.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.opt.on small{color:inherit;opacity:.85}
+.opt[disabled]{opacity:.38;cursor:not-allowed;text-decoration:line-through}
+.lbl{font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 10px;display:block}
+.lbl:first-child{margin-top:0}
+.days{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.day{flex:0 0 auto;min-width:64px;text-align:center;padding:10px 6px;border-radius:16px}
+.day b{display:block;font-size:1.2rem;font-family:var(--fh)}
+.day span{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+@media(min-width:600px){.slots{grid-template-columns:repeat(4,1fr)}}
+.slots .opt{text-align:center;padding:10px 4px}
+input,select{width:100%;font:1rem var(--fb);padding:13px 14px;border-radius:14px;border:1.5px solid var(--line);background:rgba(255,255,255,.8);color:var(--ink);min-height:48px}
+input:focus,select:focus,.opt:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.fields{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:600px){.fields.two{grid-template-columns:1fr 1fr}}
+.summary{margin-top:20px;padding:16px 18px;border-radius:16px;background:var(--soft);font-size:.95rem}
+.summary b{color:var(--accent)}
+.note{font-size:.8rem;color:var(--muted);margin-top:12px}
+/* map + footer */
+.map{border-radius:22px;overflow:hidden;min-height:300px;background:var(--soft);border:1px solid var(--glass-b)}
+.map iframe{width:100%;height:340px;border:0;display:block}
+.info{display:grid;gap:18px}
+.info li{list-style:none}
+ul.info{padding:0;margin:0}
+.info b{display:block;font-family:var(--fh)}
+footer{padding:36px 0 120px;text-align:center;color:var(--muted);font-size:.85rem;background:var(--band)}
+footer a{color:var(--accent);font-weight:600}
+/* fixed bits */
+.badge{position:fixed;left:12px;bottom:14px;z-index:90;font:600 .72rem var(--fb);text-decoration:none;color:#1F3D2B;background:rgba(246,241,231,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:9px 13px;border-radius:999px;border:1px solid rgba(201,162,39,.6);box-shadow:0 8px 22px -10px rgba(0,0,0,.4);max-width:calc(100vw - 96px);line-height:1.25}
+.badge i{font-style:normal;color:#876A10}
+.wa{position:fixed;right:14px;bottom:12px;z-index:91;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.7);transition:transform .25s}
+.wa:hover{transform:scale(1.08)}
+.wa::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:ping 2.4s infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+.toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;font-size:.9rem;z-index:120;opacity:0;pointer-events:none;transition:all .35s;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#loader{position:fixed;inset:0;z-index:200;background:var(--loader);display:grid;place-items:center;color:#fff;text-align:center}
+#loader .l-in{display:grid;gap:14px;justify-items:center}
+#loader .em{font-size:3rem;animation:bob 1s ease-in-out infinite}
+#loader .nm{font-family:var(--fh);font-size:1.5rem;font-weight:700}
+#loader .bar{width:130px;height:3px;background:rgba(255,255,255,.25);border-radius:3px;overflow:hidden}
+#loader .bar i{display:block;height:100%;width:100%;background:#fff;transform-origin:left;animation:ld .9s ease-out forwards}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes ld{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.anim .rv{opacity:0;transform:translateY(28px)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.wa::after{display:none}.anim .rv{opacity:1;transform:none}}
+
+
+h1{font-weight:600;font-size:clamp(2.8rem,11vw,5.4rem)}h2{font-weight:600;font-size:clamp(2rem,7vw,3.3rem)}h3{font-weight:700;font-size:1.35rem}
+.price{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+.price:last-child{border:0}.price b{font-family:var(--fh);font-size:1.3rem}.price span{color:var(--accent);font-weight:500;white-space:nowrap}.price small{display:block;color:var(--muted)}
+.bookbox{padding:24px}
+@media(min-width:900px){.bookbox{padding:34px}}
+
+</style>
+</head>
+<body>
+<div id="loader" role="status" aria-label="Loading"><div class="l-in"><div class="em">🌹</div><div class="nm">Rosewater</div><div class="bar"><i></i></div></div></div>
+
+<header class="nav"><div class="wrap"><a class="logo" href="#top">🌹 Rosewater</a>
+<ul><li><a href="#services">Services</a></li><li><a href="#book">Book</a></li><li><a href="#visit">Visit</a></li></ul>
+<a class="btn btn-p" href="#book">Book now</a></div></header>
+<section class="hero" id="top"><div class="hero-bg"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=70" alt="" fetchpriority="high"></div>
+<span class="float" style="right:10%;top:15%">🌸</span><span class="float" style="left:8%;top:20%;font-size:1.8rem">✨</span>
+<div class="wrap"><span class="eyebrow rise" style="color:#F6C8CF">Beauty lounge · DHA Phase 6, Lahore</span>
+<h1 class="rise">Rosewater<br>Beauty Lounge</h1>
+<p class="sub rise">Hair, skin, nails and bridal. Pick your service, choose a slot that suits you and book in under a minute, from your phone.</p>
+<div class="cta rise"><a class="btn btn-p" href="#book">Book an appointment</a><a class="btn btn-g" href="https://wa.me/923244503535?text=Hi%20Webnest%20Studio%2C%20I%20saw%20your%20demo" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+<div class="chips rise"><span class="chip">🕙 Open daily, 10am – 9pm</span><span class="chip">📍 DHA Phase 6</span></div></div></section>
+
+<section id="services"><div class="wrap"><div class="grid g2" style="align-items:center"><div class="rv"><span class="eyebrow">Services &amp; sample prices</span><h2>Treat yourself</h2><p class="lead">A clear price list means no surprises at the counter, and fewer “how much is…?” messages for your team.</p>
+<div class="glass card" style="margin-top:22px;padding:8px 22px"><div class="price"><div><b>Haircut & Blow-dry</b><small>1 hr</small></div><span>Rs 3,500</span></div><div class="price"><div><b>Global Colour</b><small>2.5 hr</small></div><span>Rs 9,000</span></div><div class="price"><div><b>Keratin Smoothing</b><small>3 hr</small></div><span>Rs 14,000</span></div><div class="price"><div><b>Bridal Makeup Trial</b><small>1.5 hr</small></div><span>Rs 12,000</span></div><div class="price"><div><b>Mani + Pedi</b><small>1.5 hr</small></div><span>Rs 4,500</span></div><div class="price"><div><b>Facial Glow Treatment</b><small>1 hr</small></div><span>Rs 5,000</span></div></div></div>
+<div class="photo rv" style="aspect-ratio:4/5"><img loading="lazy" width="800" height="1000" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=70" alt="Woman with long, healthy hair"></div></div></div></section>
+
+<section class="band"><div class="wrap"><div class="grid g3">
+<div class="card glass rv"><span class="ico">💇‍♀️</span><h3>Hair</h3><p>Cuts, colour, smoothing and styling for everyday and events.</p></div>
+<div class="card glass rv"><span class="ico">💅</span><h3>Nails</h3><p>Manicure, pedicure and nail art with a hygienic, fresh kit for every guest.</p></div>
+<div class="card glass rv"><span class="ico">👰</span><h3>Bridal</h3><p>Trials, mehndi-night and barat looks, planned with you weeks ahead.</p></div></div></div></section>
+
+<section id="book"><div class="wrap"><div class="head rv"><span class="eyebrow">Online booking · interactive demo</span><h2>Book your appointment</h2><p class="lead">Try it: choose a service, a day and a time.</p></div>
+<div class="glass bookbox rv"><span class="lbl">1 · Service</span><div class="opts" id="svc"><button type="button" class="opt" data-v="Haircut & Blow-dry">Haircut & Blow-dry<small>1 hr · Rs 3,500</small></button><button type="button" class="opt" data-v="Global Colour">Global Colour<small>2.5 hr · Rs 9,000</small></button><button type="button" class="opt" data-v="Keratin Smoothing">Keratin Smoothing<small>3 hr · Rs 14,000</small></button><button type="button" class="opt" data-v="Bridal Makeup Trial">Bridal Makeup Trial<small>1.5 hr · Rs 12,000</small></button><button type="button" class="opt" data-v="Mani + Pedi">Mani + Pedi<small>1.5 hr · Rs 4,500</small></button><button type="button" class="opt" data-v="Facial Glow Treatment">Facial Glow Treatment<small>1 hr · Rs 5,000</small></button></div>
+<span class="lbl">2 · Day</span><div class="days" id="days"></div>
+<span class="lbl">3 · Time</span><div class="slots" id="slots"></div>
+<span class="lbl">4 · Your details</span><div class="fields two"><input id="bn" placeholder="Your name" autocomplete="name"><input id="bp" placeholder="Phone / WhatsApp" inputmode="tel" autocomplete="tel"></div>
+<div class="summary" id="sum"></div><p style="margin-top:18px"><button class="btn btn-p" id="confirm" type="button">Confirm booking</button></p>
+<p class="note">Demo only. Slot availability is sample data; nothing is sent or saved.</p></div></div></section>
+
+<section id="visit" class="band"><div class="wrap"><div class="head rv"><span class="eyebrow">Find us</span><h2>Visit the lounge</h2></div>
+<div class="grid g2"><div class="glass card rv"><ul class="info"><li><b>📍 Address</b>Sample address, DHA Phase 6, Lahore</li><li><b>🕙 Hours</b>Every day, 10:00 am – 9:00 pm</li><li><b>💬 Questions?</b>Message us on WhatsApp</li></ul><p style="margin-top:22px"><a class="btn btn-p" href="https://wa.me/923244503535?text=Hi%20Webnest%20Studio%2C%20I%20saw%20your%20demo" target="_blank" rel="noopener">Send an enquiry</a></p></div>
+<div class="map rv"><iframe title="Map of DHA Phase 6, Lahore" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=DHA+Phase+6%2C+Lahore&amp;output=embed"></iframe></div></div></div></section>
+<footer><div class="wrap">Rosewater Beauty Lounge is a fictional salon created as a sample. Built by <a href="https://webneststudio.co/">Webnest Studio</a>, Lahore.</div></footer>
+
+<a class="badge" href="https://webneststudio.co/" target="_blank" rel="noopener"><i>●</i> Demo website by Webnest Studio</a>
+<a class="wa" href="https://wa.me/923244503535?text=Hi%20Webnest%20Studio%2C%20I%20saw%20your%20demo" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" defer></script>
+<script>var BOOK={label:'Your booking',what:'service',need:'a service',done:'Booked!',skipSunday:false,times:['10:00','11:30','1:00 pm','2:30 pm','4:00 pm','5:30 pm','7:00 pm','8:00 pm']};</script>
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+var loader=$('#loader');
+function hide(){if(!loader||loader._h)return;loader._h=1;if(window.gsap&&!rm){gsap.to(loader,{opacity:0,duration:.45,onComplete:function(){loader.remove()}})}else loader.remove()}
+window.addEventListener('load',function(){setTimeout(hide,rm?0:700)});setTimeout(hide,2600);
+var nav=$('.nav');function sc(){nav&&nav.classList.toggle('scrolled',window.scrollY>40)}sc();window.addEventListener('scroll',sc,{passive:true});
+var tt;window.toast=function(m){var t=$('.toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('show')},3200)};
+document.addEventListener('DOMContentLoaded',function(){
+ if(window.gsap&&window.ScrollTrigger&&!rm){
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){var lenis=new Lenis({lerp:.15,anchors:true});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);window._lenis=lenis}
+  document.documentElement.classList.add('anim');
+  gsap.fromTo('.hero .rise',{y:34,opacity:0},{y:0,opacity:1,duration:.9,stagger:.12,delay:.55,ease:'power3.out',clearProps:'transform'});
+  gsap.to('.hero-bg img',{yPercent:9,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  $$('.float').forEach(function(f,i){gsap.to(f,{y:(i%2?-1:1)*60,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}})});
+  ScrollTrigger.batch('.rv',{start:'top 90%',once:true,onEnter:function(b){gsap.to(b,{opacity:1,y:0,duration:.8,stagger:.09,ease:'power3.out',overwrite:true})}});
+  setTimeout(function(){ScrollTrigger.refresh()},1200);
+ }
+ /* booking widget (salon, clinic) */
+ var bk=$('#book');
+ if(bk){
+  var sel={svc:null,day:null,slot:null};
+  var days=$('#days'),slots=$('#slots'),sum=$('#sum');
+  var DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var base=new Date(2026,11,7);
+  var made=0,i=0;
+  while(made<7){var d=new Date(base);d.setDate(base.getDate()+i);i++;if(d.getDay()===0&&BOOK.skipSunday)continue;
+   var b=document.createElement('button');b.type='button';b.className='opt day';b.dataset.i=made;b.dataset.txt=DN[d.getDay()]+' '+d.getDate()+' '+MN[d.getMonth()];
+   b.innerHTML='<span>'+DN[d.getDay()]+'</span><b>'+d.getDate()+'</b><span>'+MN[d.getMonth()]+'</span>';days.appendChild(b);made++}
+  BOOK.times.forEach(function(t,k){var b=document.createElement('button');b.type='button';b.className='opt';b.textContent=t;b.dataset.k=k;slots.appendChild(b)});
+  function taken(di,k){return ((di*5+k*3+2)%7===0)}
+  function refreshSlots(){$$('.opt',slots).forEach(function(b){var t=sel.day!==null&&taken(sel.day,+b.dataset.k);b.disabled=t;b.title=t?'Already booked (sample)':'';if(t&&b.classList.contains('on')){b.classList.remove('on');sel.slot=null}})}
+  function upd(){var p=[];p.push(sel.svc?'<b>'+sel.svc+'</b>':'a '+BOOK.what);p.push(sel.day!==null?$$('.day',days)[sel.day].dataset.txt:'pick a day');p.push(sel.slot||'pick a time');sum.innerHTML=BOOK.label+': '+p.join(' · ')}
+  $$('.opt',$('#svc')).forEach(function(b){b.onclick=function(){$$('.opt',$('#svc')).forEach(function(x){x.classList.remove('on')});b.classList.add('on');sel.svc=b.dataset.v;upd()}});
+  days.onclick=function(e){var b=e.target.closest('.day');if(!b)return;$$('.day',days).forEach(function(x){x.classList.remove('on')});b.classList.add('on');sel.day=+b.dataset.i;refreshSlots();upd()};
+  slots.onclick=function(e){var b=e.target.closest('.opt');if(!b||b.disabled)return;$$('.opt',slots).forEach(function(x){x.classList.remove('on')});b.classList.add('on');sel.slot=b.textContent;upd()};
+  $('#confirm').onclick=function(){var n=$('#bn').value.trim(),p=$('#bp').value.trim();
+   if(!sel.svc||sel.day===null||!sel.slot){toast('Pick '+BOOK.need+', a day and a time first');return}
+   if(!n||!p){toast('Add your name and phone number');return}
+   sum.innerHTML='✅ <b>'+BOOK.done+'</b> '+n+', '+sel.svc+' on '+$$('.day',days)[sel.day].dataset.txt+' at '+sel.slot+'. <br><small>(Demo only — nothing was sent.)</small>';toast('Demo: booking confirmed')};
+  upd();
+ }
+});
+})();
+</script>
+<script></script>
+</body>
+</html>
