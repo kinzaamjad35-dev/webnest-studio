@@ -16,7 +16,7 @@
   'use strict';
 
   /* ---------- 1. Setup & helpers ---------- */
-  const WHATSAPP_NUMBER = '[WHATSAPP NUMBER]';   // e.g. 923001234567 (no + or spaces)
+  const WHATSAPP_NUMBER = '923244503535';   // +92 324 4503535
 
   const $ = (sel, ctx = document) => ctx.querySelector(sel);
   const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
@@ -93,19 +93,25 @@
   /* ---------- 8 (defined early). Count-up numbers ---------- */
   // Any element with data-count="1234" counts up when it scrolls into view.
   // Non-numbers (like "[RESULT 1]") are left exactly as written.
-  function prepareCounter(el) {
+  function prepareCounter(el, { immediate = false } = {}) {
     const raw = (el.dataset.count || '').replace(/,/g, '');
     const target = parseFloat(raw);
     if (Number.isNaN(target)) return null;
     const decimals = (raw.split('.')[1] || '').length;
     const suffix = el.dataset.suffix || '';
     const fmt = (n) => n.toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals }) + suffix;
-    el.textContent = fmt(0);
+    // Keep the already-rendered final value in the HTML so nothing flashes as 0 on load.
     return () => {
+      if (immediate) {
+        el.textContent = fmt(target);
+        return;
+      }
       const obj = { v: 0 };
+      el.textContent = fmt(0);
       gsap.to(obj, {
         v: target, duration: target >= 100 ? 1.5 : 1, ease: 'power2.out',
         onUpdate: () => { el.textContent = fmt(obj.v); },
+        onComplete: () => { el.textContent = fmt(target); },
       });
     };
   }
@@ -132,7 +138,7 @@
     const heroChars = splitChars($('.hero-brand-name'));
     $('.hero-brand').setAttribute('aria-hidden', 'true');     // decorative; nav already names the brand
     const heroWords = splitWords($('.hero-title'));
-    const heroCounters = $$('.hero [data-count]').map(prepareCounter).filter(Boolean);
+    const heroCounters = $$('.hero [data-count]').map((el) => prepareCounter(el, { immediate: true })).filter(Boolean);
 
     // GSAP owns the 3D transforms of the devices so floating & tilt can combine.
     gsap.set('.laptop', { clearProps: 'transform' });
@@ -246,7 +252,7 @@
     /* ---------- 4. Lenis smooth scrolling (synced with ScrollTrigger) ---------- */
     let lenis = null;
     if (!reduceMotion && window.Lenis) {
-      lenis = new Lenis({ lerp: .09, smoothWheel: true });
+      lenis = new Lenis({ lerp: .16, wheelMultiplier: 1.3, smoothWheel: true, syncTouch: false, touchMultiplier: 1 });
       lenis.on('scroll', ScrollTrigger.update);
       gsap.ticker.add((time) => lenis.raf(time * 1000));
       gsap.ticker.lagSmoothing(0);
@@ -446,9 +452,10 @@
       if (!target) return;
       e.preventDefault();
       closeMenu();
-      const offset = id === '#top' ? 0 : -60;
+      const navH = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 84;
+      const offset = id === '#top' ? 0 : -(navH + 12);
       if (lenis()) {
-        lenis().scrollTo(id === '#top' ? 0 : target, { offset, duration: 1.4, easing: (t) => 1 - Math.pow(1 - t, 4) });
+        lenis().scrollTo(id === '#top' ? 0 : target, { offset, duration: .65, easing: (t) => 1 - Math.pow(1 - t, 3) });
       } else {
         const y = id === '#top' ? 0 : target.getBoundingClientRect().top + window.scrollY + offset;
         window.scrollTo({ top: y, behavior: reduceMotion ? 'auto' : 'smooth' });
@@ -574,12 +581,21 @@
     return null;
   }
 
-  function scrollChat() { chatLog.scrollTop = chatLog.scrollHeight; }
+  function scrollChat() {
+    const go = () => { chatLog.scrollTop = chatLog.scrollHeight; };
+    go();
+    requestAnimationFrame(() => { go(); requestAnimationFrame(go); });
+  }
 
   function pop(el) {
     if (hasGSAP && !reduceMotion) {
-      gsap.fromTo(el, { opacity: 0, scale: .82, y: 12 }, { opacity: 1, scale: 1, y: 0, duration: .55, ease: 'back.out(1.7)' });
+      gsap.fromTo(el, { opacity: 0, scale: .82, y: 12 }, {
+        opacity: 1, scale: 1, y: 0, duration: .55, ease: 'back.out(1.7)',
+        onUpdate: scrollChat,
+        onComplete: scrollChat,
+      });
     }
+    scrollChat();
   }
 
   function addMessage(html, who) {
@@ -652,7 +668,8 @@
     e.preventDefault();
     if (a.dataset.openDemo) { openModal(a.dataset.openDemo, a); return; }
     const target = $(a.getAttribute('href'));
-    if (lenis()) lenis().scrollTo(target, { offset: -60, duration: 1.4 });
+    const navH = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 84;
+    if (lenis()) lenis().scrollTo(target, { offset: -(navH + 12), duration: .65 });
     else target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
   });
 
