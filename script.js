@@ -135,8 +135,6 @@
     const mm = gsap.matchMedia();
 
     /* ---------- 3a. Prepare hero intro (hidden states are set right away) ---------- */
-    const heroChars = splitChars($('.hero-brand-name'));
-    $('.hero-brand').setAttribute('aria-hidden', 'true');     // decorative; nav already names the brand
     const heroWords = splitWords($('.hero-title'));
     const heroCounters = $$('.hero [data-count]').map((el) => prepareCounter(el, { immediate: true })).filter(Boolean);
 
@@ -150,19 +148,13 @@
 
     const intro = gsap.timeline({ paused: true });
     if (reduceMotion) {
-      intro.fromTo(['.hero-brand', '.hero-title', '.hero-fade', '#devices'], { opacity: 0 }, { opacity: 1, duration: .6, stagger: .08 })
+      intro.fromTo(['.hero-title', '.hero-fade', '#devices'], { opacity: 0 }, { opacity: 1, duration: .6, stagger: .08 })
            .call(() => heroCounters.forEach((run) => run()));
     } else {
       intro
-        // Nest draws itself, fills in, then the golden egg drops softly into it
-        .fromTo('.hero-logo .draw', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: .9, stagger: .12, ease: 'power2.inOut' })
-        .fromTo('.hero-logo .logo-bowl', { fillOpacity: 0 }, { fillOpacity: 1, duration: .5 }, '-=.55')
-        .fromTo('.hero-logo .logo-egg', { y: -16, opacity: 0 }, { y: 0, opacity: 1, duration: .7, ease: 'back.out(2.2)' }, '-=.35')
-        .fromTo(heroChars, { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: .7, stagger: .03 }, '-=.8')
-        .fromTo('.hero-brand-loc', { opacity: 0, x: -8 }, { opacity: 1, x: 0, duration: .6 }, '-=.4')
         .fromTo(heroWords,
           { yPercent: 55, opacity: 0, filter: 'blur(10px)' },
-          { yPercent: 0, opacity: 1, filter: 'blur(0px)', duration: 1, stagger: .045, clearProps: 'filter' }, '-=.95')
+          { yPercent: 0, opacity: 1, filter: 'blur(0px)', duration: 1, stagger: .045, clearProps: 'filter' })
         .fromTo('.hero-fade', { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: .9, stagger: .12 }, '-=.75')
         .call(() => heroCounters.forEach((run) => run()), null, '-=.5')
         .fromTo('#devices', { y: 70, opacity: 0, rotationX: 14 }, { y: 0, opacity: 1, rotationX: 0, duration: 1.6, ease: 'expo.out' }, .55)
