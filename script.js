@@ -894,12 +894,12 @@
 
   /* ---------- (c) Clothing storefront ---------- */
   const products = [
-    { name: 'Noor Lawn 3-Piece', cat: 'lawn', price: 6450, sizes: ['S', 'M', 'L'], bg: 'radial-gradient(circle at 30% 30%, #f6f1e7 0 10%, transparent 11%) 0 0/28px 28px, linear-gradient(160deg,#8fb39a,#3E6B4E)' },
+    { name: 'Noor Lawn 3-Piece', cat: 'lawn', price: 6450, sizes: ['S', 'M', 'L'], bg: 'radial-gradient(circle at 30% 30%, #f6f4f1 0 10%, transparent 11%) 0 0/28px 28px, linear-gradient(160deg,#8fb39a,#4A5380)' },
     { name: 'Gulnar Printed Lawn', cat: 'lawn', price: 5900, sizes: ['S', 'M', 'L'], bg: 'repeating-linear-gradient(45deg,#e7c6a7 0 8px,#d9a77f 8px 16px)' },
-    { name: 'Saba Embroidered Kurta', cat: 'kurta', price: 4200, sizes: ['S', 'M', 'L'], bg: 'radial-gradient(circle,#C9A227 0 2px,transparent 3px) 0 0/14px 14px, linear-gradient(#1F3D2B,#16301F)' },
-    { name: 'Classic Cotton Kurta', cat: 'kurta', price: 3600, sizes: ['S', 'M', 'L'], bg: 'linear-gradient(90deg,#efe6d4 0 50%,#e6dac2 50%) 0 0/12px 12px' },
+    { name: 'Saba Embroidered Kurta', cat: 'kurta', price: 4200, sizes: ['S', 'M', 'L'], bg: 'radial-gradient(circle,#E25C48 0 2px,transparent 3px) 0 0/14px 14px, linear-gradient(#1A2048,#101533)' },
+    { name: 'Classic Cotton Kurta', cat: 'kurta', price: 3600, sizes: ['S', 'M', 'L'], bg: 'linear-gradient(90deg,#eae8e4 0 50%,#e6dac2 50%) 0 0/12px 12px' },
     { name: 'Chikankari Dupatta', cat: 'dupatta', price: 2800, sizes: [], bg: 'radial-gradient(circle at 50% 50%, #fff 0 18%, transparent 20%) 0 0/20px 20px, linear-gradient(#e8dfee,#c9b8d6)' },
-    { name: 'Organza Dupatta', cat: 'dupatta', price: 3200, sizes: [], bg: 'linear-gradient(120deg,#f3d9a4,#C9A227 60%,#a8851a)' },
+    { name: 'Organza Dupatta', cat: 'dupatta', price: 3200, sizes: [], bg: 'linear-gradient(120deg,#f3d9a4,#E25C48 60%,#a8851a)' },
   ];
   const shopGrid = $('#shopGrid');
   const shopToast = $('#shopToast');
